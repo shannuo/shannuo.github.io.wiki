@@ -39,7 +39,7 @@
 
 #### 前端小项目
 
-最喜欢的一部分~今天写了猜拳小游戏，[点这里来跟我的小项目猜拳呀](https://shannuo.github.io/tryFe/%E7%9F%B3%E5%A4%B4%E5%89%AA%E5%88%80%E5%B8%83/ "点这里来跟我的小项目猜拳呀")
+最喜欢的一部分~今天写了猜拳小游戏，**[点这里来跟我的小项目猜拳呀]**(https://shannuo.github.io/tryFe/%E7%9F%B3%E5%A4%B4%E5%89%AA%E5%88%80%E5%B8%83/ "点这里来跟我的小项目猜拳呀")
 项目要求在[这里](https://github.com/baidu-ife/ife/tree/master/2015_summer "这里")
 
 ###### 心路历程：
